@@ -1,0 +1,10 @@
+powerbi:
+  tenant_id: ""
+  client_id: ""
+  client_secret: ""
+
+paths:
+  local_db: data/sample_actions.db
+
+validation:
+  tolerance: 0

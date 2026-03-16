@@ -1,0 +1,12 @@
+streamlit
+pandas
+numpy
+sqlite-utils
+plotly
+networkx
+pyadomd
+msal
+requests
+pyyaml
+pytest
+click
